@@ -1,0 +1,2 @@
+# Welcome to the Strand Wiki!
+Here's where all the custom commands and modules that we make for the popular Discord bot, [Dyno](https://dynobot.net), will be displayed. In here, you'll find guides on setting up custom commands and even writing your own!

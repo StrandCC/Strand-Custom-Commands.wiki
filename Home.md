@@ -2,12 +2,12 @@
 
 If you want to see the actual commands, see the [commands](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/tree/master/Commands) folder.
 
-Here you can the syntax, usage and examples of our commands.
+Here you can view the syntax, usage and examples of our commands.
 
 ---
 
 **Home**
-* [Home](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki)(You're here!)
+* [Home](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki) (You're here!)
 
 **Standalone Commands**
 * [Basic Commands](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/Basic-Commands)
@@ -25,4 +25,4 @@ Here you can the syntax, usage and examples of our commands.
 
 ---
 
-*We assume you are using the default command prefix, `?`.*
+*We assume you are using the default command prefix which is `?`.*

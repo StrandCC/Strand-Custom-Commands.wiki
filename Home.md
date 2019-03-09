@@ -1,10 +1,11 @@
 **Welcome to the Strand Custom Commands wiki!**
 
-If you want to see the actual commands, see the pcommands](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/tree/master/Commands) folder.
+If you want to see the actual commands, see the [commands](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/tree/master/Commands) folder.
 
 Here you can the syntax, usage and examples of our commands.
 
-### Pages
+---
+
 **Home**
 * [Home](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki)(You're here!)
 
@@ -21,3 +22,7 @@ Here you can the syntax, usage and examples of our commands.
 * [Suggestion Module](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/Suggestion-Module)
 * [Support Tickets](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/Support-Tickets)
 * [Verification Module](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/Verification-Module)
+
+---
+
+*We assume you are using the default command prefix, `?`.*

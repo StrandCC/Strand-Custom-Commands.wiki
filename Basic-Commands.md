@@ -1,5 +1,5 @@
-| Name   | Usage                | Example                   | Advanced Options |
-| ------ | -------------------- | ------------------------- | ---------------- |
-| ?dm    | ?dm [user] [message] | ?dm @Nex#1860 You're cool | None             |
-| ?embed | ?embed [message]     | ?embed This is an embed   | None             |
-| ?say   | ?say [message]       | ?say Hi, I'm Dyno!        | None             |
+| Name | Usage | Example | Advanced Options |
+| --- | --- | --- | --- | 
+| ?dm | ?dm [user] [message] | ?dm @Nex#1860 New message |
+| ?embed | ?embed [message] | ?embed Here's an embed | 
+| ?say | ?say [message] | ?say I'm cool |

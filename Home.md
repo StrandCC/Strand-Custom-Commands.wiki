@@ -1,0 +1,1 @@
+Welcome to the command's wiki. Here you will find how to correctly use our commands with example. 

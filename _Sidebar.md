@@ -1,13 +1,11 @@
 **Home**
 * [Home](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki)
-
 **Standalone Commands**
 * [Basic Commands](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/Basic-Commands)
 * [Entertainment Commands](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/Entertainment-Commands)
 * [Moderation Commands](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/Moderation-Commands)
 * [One Word Searches](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/One-Word-Searches)
 * [Utility Commands](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/Utility-Commands)
-
 **Modules**
 * [Polls Module](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/Polls-Module)
 * [Profile Module](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/Profile-Module)

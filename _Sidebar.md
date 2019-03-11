@@ -8,7 +8,7 @@
 * [One Word Searches](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/One-Word-Searches)
 * [Utility Commands](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/Utility-Commands)
 
-**Modules**
+**Modules** | **[Overview](https://github.com/StrandCC/Strand-Custom-Commands/wiki/Module-Overview)**
 * [Polls Module](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/Polls-Module)
 * [Profile Module](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/Profile-Module)
 * [Suggestion Module](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki/Suggestion-Module)

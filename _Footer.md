@@ -1,2 +1,2 @@
-Strand Custom Commands 2019  
+[Strand Custom Commands](https://github.com/StrandCC/Strand-Custom-Commands)
 Written by [TheRoboticon](mailto:roboticon@strandcc.tk), [Nex](mailto:nex@strandcc.tk), and [QuinnTDIP](mailto:quinntdip@strandcc.tk).

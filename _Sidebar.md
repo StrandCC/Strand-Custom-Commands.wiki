@@ -1,5 +1,5 @@
 **Home**
-* [Home](https://github.com/Strand-Custom-Commands/Strand-Custom-Commands/wiki)
+* [Home](https://github.com/StrandCC/Strand-Custom-Commands/wiki)
 
 **Standalone Commands**
 * [Basic Commands](https://github.com/StrandCC/Strand-Custom-Commands/wiki/Basic-Commands)

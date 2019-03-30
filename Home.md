@@ -17,12 +17,12 @@ Here you can view the syntax, usage and examples of our commands.
 * [Utility Commands](https://github.com/StrandCC/Strand-Custom-Commands/wiki/Utility-Commands)
 
 **Modules** | **[Overview](https://github.com/StrandCC/Strand-Custom-Commands/wiki/Module-Overview)**
+* [Lottery Module](https://github.com/StrandCC/Strand-Custom-Commands/wiki/Lottery-Module)
 * [Polls Module](https://github.com/StrandCC/Strand-Custom-Commands/wiki/Polls-Module)
 * [Profile Module](https://github.com/StrandCC/Strand-Custom-Commands/wiki/Profile-Module)
 * [Suggestion Module](https://github.com/StrandCC/Strand-Custom-Commands/wiki/Suggestion-Module)
 * [Support Tickets](https://github.com/StrandCC/Strand-Custom-Commands/wiki/Support-Tickets)
 * [Verification Module](https://github.com/StrandCC/Strand-Custom-Commands/wiki/Verification-Module)
-* [Lottery Module](https://github.com/StrandCC/Strand-Custom-Commands/wiki/Lottery-Module)
 ---
 
 *We assume you are using the default command prefix which is `?`.*

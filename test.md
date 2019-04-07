@@ -18,6 +18,7 @@
 <a href="https://discord.gg/Qn2nWGm">
 <img src="https://img.shields.io/discord/483008720167632929.svg?color=%237289DA&label=Discord&logo=Discord&style=for-the-badge">
 </a>
+</div>
   
 ---
   

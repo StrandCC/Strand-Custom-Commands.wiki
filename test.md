@@ -39,7 +39,7 @@ Yeah. Me too! That's why this tool exists.
 - Save yourselves from those malicious ads.
 - Add any anime to your watch list using `anime watch` and let anime downloader take care of everything for you.
 - Download using external downloader ([aria2](https://aria2.github.io/) recommended).
-- Configurable using `config.json`. See [doc](https://github.com/vn-ki/anime-downloader/wiki/Config).
+- Configurable using `config.json`. See [documentation](https://github.com/vn-ki/anime-downloader/wiki/Config).
   
 ## Supported Sites
 
@@ -102,4 +102,4 @@ See [development instructions](https://github.com/vn-ki/anime-downloader/wiki/De
 
 ---
 
-*Please don't judge me for not paying for anime. I want to support these animation studios, but being a college student, I can't.*
+*Please don't judge me for not paying for anime. I want to support the anime industry, but being a college student, I can't.*

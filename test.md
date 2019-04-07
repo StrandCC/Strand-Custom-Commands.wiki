@@ -5,19 +5,19 @@
 <br>
 <br>
 <a href="https://travis-ci.com/vn-ki/anime-downloader">
-<img src="https://img.shields.io/travis/com/vn-ki/anime-downloader.svg?style=popout-badge&logo=Travis%20CI">
+<img src="https://img.shields.io/travis/com/vn-ki/anime-downloader.svg?style=popout-square&logo=Travis%20CI">
 </a>
 <a href="https://codecov.io/gh/vn-ki/anime-downloader">
-<img src="https://img.shields.io/codecov/c/github/vn-ki/anime-downloader.svg?logo=codecov&style=popout-badge">
+<img src="https://img.shields.io/codecov/c/github/vn-ki/anime-downloader.svg?logo=codecov&style=popout-square">
 </a>
 <a href="https://pypi.org/project/anime-downloader/">
-<img src="https://img.shields.io/badge/Python-3.3%2B-lightblue.svg?style=popout-badge&logo=python">
+<img src="https://img.shields.io/badge/Python-3.3%2B-lightblue.svg?style=popout-square&logo=python">
 </a>
 <a href="https://pypi.org/project/anime-downloader/">
-<img src="https://img.shields.io/pypi/v/anime-downloader.svg?color=lightblue&logo=python&style=popout-badge">
+<img src="https://img.shields.io/pypi/v/anime-downloader.svg?color=lightblue&logo=python&style=popout-square">
 </a>
 <a href="https://discord.gg/Qn2nWGm">
-<img src="https://img.shields.io/discord/483008720167632929.svg?color=%237289DA&label=Discord&logo=Discord&style=popout-badge">
+<img src="https://img.shields.io/discord/483008720167632929.svg?color=%237289DA&label=Discord&logo=Discord&style=popout-square">
 </a>
 </div>
   

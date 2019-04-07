@@ -25,11 +25,11 @@
   
 # Anime Downloader
 
-Ever dreamt about watching anime for free effortlessly without all those unbearable ads? Ever dreamt of downloading your favourite anime for that long trip? Yeah. Me too!
+Ever dreamt about watching anime for free effortlessly without all those unbearable ads? Ever dreamt of downloading your favourite anime for that long trip?
 
-<img src="https://camo.githubusercontent.com/49e0387e9d417d5563684c672f94e7ee2094ceda/68747470733a2f2f7468756d62732e6766796361742e636f6d2f49676e6f72616e74596f756e67446f776974636865722d73697a655f726573747269637465642e676966">
-  
-That's why this tool exists.
+![kawaii](https://thumbs.gfycat.com/IgnorantYoungDowitcher-size_restricted.gif)
+
+Yeah. Me too! That's why this tool exists.
 
 ## Features
 

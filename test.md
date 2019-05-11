@@ -5,7 +5,7 @@
 <img src="https://cdn.discordapp.com/avatars/335405822106664961/c6d0cf39e8e2b3d73e922d039968902c.png?size=256">
 </div>
 <h3 align="center">
-<a href="mailto:hello@strandcc.com">Roboticon</a>
-<a href="mailto:hello@strandcc.com">Mr.MasterSword</a>
+<a href="mailto:hello@strandcc.com">Roboticon</a>&nbsp;&nbsp;&nbsp;
+<a href="mailto:hello@strandcc.com">Mr.MasterSword</a>&nbsp;&nbsp;&nbsp;
 <a href="mailto:hello@strandcc.com">Nex</a>
 </div>

@@ -1,2 +1,2 @@
 Strand Custom Commands • Wiki  
-Written by [TheRoboticon](mailto:roboticon@strandcc.tk), [Nex](mailto:nex@strandcc.tk), and [QuinnTDIP](mailto:quinntdip@strandcc.tk).
+Written by [Sobriquet](mailto:sobriquet@strandcc.com), [Nex](mailto:nex@strandcc.com), and [Sword](mailto:sword@strandcc.com).
